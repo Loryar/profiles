@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Layout practice
+        
+        </title>
+        <style>
+            
+            
+            .preview {
+                
+                margin-left: 0px;
+                margin-right: 0px;
+                display : inline-block;
+                vertical-align: top;
+                
+            }
+            .thumbnail{
+                width: 150px;
+                height: 200px;
+                object-fit: cover;
+
+            }
+            .add-friend{
+                size: 40px;
+                background-color: rgb(80, 126, 225);
+                color: white;
+                padding-bottom: 4px;
+                padding-top: 4px;
+                margin-top: 10px;
+                font-family:Arial;
+                font-size: 17px;
+                padding-top:5px;
+                padding-bottom:5px;
+                padding-left:13px;
+                padding-right:13px;
+                border-radius : 6px;
+                border:none;
+                box-shadow: 5px 5px 7px rgba(0, 0, 0, 0.3); 
+
+            }
+            .add-friend:active {
+            box-shadow : inset  0px 0px 5px rgba(0, 0, 0, 0.3)
+              
+
+            }
+            .add-friend:hover{
+                cursor:pointer;
+                opacity : 0.9;
+                
+            }
+           
+            
+                .mutual{
+                display:inline-block;
+                margin-top: 5px;
+                margin-bottom: 0px;
+                margin-left:6px;
+                text-align: top;
+                border-color: aqua;
+                border:10px;
+                font-family:Arial;
+              
+                font-size: 14px;
+
+                color:rgb(82, 79, 79);
+                
+                
+            }
+            .pfp{
+               
+                width: 30px;
+                height: 30px;
+                object-fit:cover;
+                border-radius: 15px;
+                object-position: top;
+
+                
+                
+                
+
+            }
+            .name{
+                margin-bottom: 0px;
+                margin-top: 0px;
+                font-weight: bold;
+                font-size:18px;
+                font-family:Arial;
+                
+                
+                
+                
+            }
+            .desc{
+                display: flex
+                
+            }
+            .preview-text{
+                margin-left: 9px;
+            }
+
+
+        </style>
+    </head>
+    <body>
+        <div class = "preview">
+            <div >
+                <img class = "thumbnail" src = "https://imgs.search.brave.com/C1nGsreMoLWOSRAlYZQY6yuZFOesQy8VakK47BRaa3M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vcG9ydHJhaXQt/cGVyc2lhbi1jYXQt/d2l0aC1sb25nLWx1/c2gtY29hdC1leHBy/ZXNzaXZlLWV5ZXMt/cGVyZmVjdC1jYXQt/bG92ZXJzLWJyZWVk/XzQ2Nzc4My01NTU2/LmpwZz9zZW10PWFp/c19oeWJyaWQmdz03/NDAmcT04MA">
+            </div>
+            <div class="preview-text">
+               <div>
+                <p  class = " name">
+                    Oliver
+                </p>
+
+                
+
+
+               </div> 
+               <div class="desc">
+                <img class = "pfp" src = "https://imgs.search.brave.com/C1nGsreMoLWOSRAlYZQY6yuZFOesQy8VakK47BRaa3M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vcG9ydHJhaXQt/cGVyc2lhbi1jYXQt/d2l0aC1sb25nLWx1/c2gtY29hdC1leHBy/ZXNzaXZlLWV5ZXMt/cGVyZmVjdC1jYXQt/bG92ZXJzLWJyZWVk/XzQ2Nzc4My01NTU2/LmpwZz9zZW10PWFp/c19oeWJyaWQmdz03/NDAmcT04MA""	>
+
+                <p class = mutual>
+                    2 mutual friends
+                </p>
+                
+               </div>
+               <div>
+                <button class="add-friend">
+                    Add Friend
+                </button>
+               </div>
+            </div>
+        </div>
+
+        <div class = "preview">
+            <div >
+                <img class = "thumbnail" src = "thumbnail2.webp" height="150">
+            </div>
+            <div class="preview-text">
+               <div>
+                <p  class = " name">
+                    Mikoto
+                </p>
+
+                
+
+
+               </div> 
+               <div class="desc">
+                <img class = "pfp" src = "pfp2.webp" >
+
+                <p class = mutual>
+                    5 mutual friends
+                </p>
+                
+               </div>
+               <div>
+                <button class="add-friend">
+                    Add Friend
+                </button>
+               </div>
+            </div>
+        </div>
+
+        <div class = "preview">
+            <div >
+                <img class = "thumbnail" src = "thumbnail3.webp">
+            </div>
+            <div class="preview-text">
+               <div>
+                <p  class = " name">
+                    Kamikaze
+                </p>
+
+                
+
+
+               </div> 
+               <div class="desc">
+                <img class = "pfp" src = "pfp3.webp">
+
+                <p class = mutual>
+                    3 mutual friends
+                </p>
+                
+               </div>
+               <div>
+                <button class="add-friend">
+                    Add Friend
+                </button>
+               </div>
+            </div>
+        </div>
+                
+    </body>
+</html>
